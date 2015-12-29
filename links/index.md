@@ -4,4 +4,4 @@ title: 友情链接
 comments: no
 ---
 
-### [flowsnow](http://flowsnow.net)
+### [flowsnow](http://flowsnow.net) 热衷于c++/php开发，Linux运维工程师，长安大学
