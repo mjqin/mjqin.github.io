@@ -15,7 +15,7 @@ tags: acmer
 先来欣赏几发比赛图缓解一下心情。
 ![](../image/2015ecfinal.jpg)
 Ecfinal这是最近的也是最后一场比赛了，蓝色的马甲加上google的帽子，穿上之后秒变程序员，浑身气质暴露无遗。
-![](../image/2015ecfinal_1.JPG)
+![](../image/2015ecfinal_1.jpg)
 ![](../image/2015ecfinal_2.JPG)
 Ecfinal颁奖典礼，队名没念也就算了，竟然还将学校名字念成了东北大学！！这还是好基友嘛。。--|||
 ![](../image/2015ecfinal_3.JPG)
