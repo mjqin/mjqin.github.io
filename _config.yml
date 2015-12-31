@@ -13,4 +13,6 @@ duoshuo: mjqin
 weibo: 
 hub: mjqin
 safe: true
+pygments: true
+auto: true
 about: "Just for fun."
