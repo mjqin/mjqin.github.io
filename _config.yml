@@ -1,7 +1,7 @@
-markdown: rdiscount
+#markdown: rdiscount
 permalink: /:title/
 url: http://mjqin.github.io
-rouge: pygments
+#highlighter: pygments
 gems: [jekyll-paginate]
 paginate: 20
 paginate_path: "page:num"
