@@ -11,10 +11,10 @@ tags: python
 在我学过的其他语言当中，基本上也都包含有类这个概念，类在编程上也确实给了我们很大方便，尤其是在做工程比较大的项目时，类和对象的使用将会是的代码的结构更加清晰，功能更加模块化，便于修改和调试。
 在Python中定义一个类只需要简单的两句：
 
-{ highlight python linenos }
+{% highlight python linenos %}
 class <类名>(父类名)：
     pass
-{ endhighlight }
+{% endhighlight %}
 
 这个类表面上看起来什么也没有实现，但实际上python中没有继承其他类的类会自动继承object类。
 
@@ -25,7 +25,7 @@ class <类名>(父类名)：
 * 方法调用需要先实例化一个类对象。
 * 方法需要缩进，表示属于类中的内容。
 
-{ highlight python linenos }
+{% highlight python linenos %}
 class MyClass:
     myName = "Andy"
     
@@ -71,14 +71,14 @@ Jane
 King
 Jane
 Jack
-{ endhighlight }
+{% endhighlight %}
 
 类包含两种属性，实例属性和类属性。实例属性即同一个类的不同实例，他们的值是不相关的，如代码中的x，y变量，定义时使用self.属性名，调用时也这样用；而类属性则是所有实例共有的，直接在类中单独定义，使用时用“类名.类变量名”。但是注意，如果在实例中使用“实例对象名.类变量名”来修改类变量的值，那么这个类变量就不在具有“类”的属性了，而是成为了实例变量。
 
 #### 静态方法和类方法
 
 和其他语言中静态方法类似，也就是在未实例化时也可以通过类名来调用静态方法，python中用@staticmethod来修饰，类方法和静态方法不同的一点是必须有默认参数cls，类方法用@classmethod来修饰。
-{ highlight python linenos }
+{% highlight python linenos %}
 class MyClass:
     @staticmethod
     def static_metd():
@@ -93,7 +93,7 @@ MyClass.class_metd()
 my = MyClass()
 my.static_metd()
 my.class_metd()
-{ endhighlight }
+{% endhighlight %}
 
 #### 类的继承
 类的继承格式在定义中已经说明，子类继承父类之后就拥有了父类的属性和方法，但是不能继承父类的私有属性和方法（前缀为两个下划线的），同时，子类也可以重载父类的方法。当子类继承多个父类时，如果父类中有同名的方法，但在类中使用时未指定父类名，那么python解释器将从从左至右依次搜索，即调用先继承的类中同名的方法。
@@ -101,7 +101,7 @@ my.class_metd()
 ### 0x07 异常处理
 异常处理的一般结构如下：
 
-{ highlight python linenos }
+{% highlight python linenos %}
 try:
 		<语句>     		#可能产生异常的语句块
 except <异常名1>:
@@ -113,7 +113,7 @@ else:
 		<语句>				#未触发异常则执行这里
 finally:
 		<语句>				#始终执行，一般释放资源等
-{ endhighlight }
+{% endhighlight %}
 
 Python中常见的异常如下：
 
