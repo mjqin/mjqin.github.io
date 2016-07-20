@@ -28,7 +28,7 @@ tags: Android Xposed
 {% endhighlight %}
 
 * 手机必须获取Root权限，然后安装[XposedInstaller](http://pan.baidu.com/s/1hrBywxI)，安装完之后如下图，在模块中勾选要开发的项目名。
-！[](../image/xposed-installer.jpg)
+![](../image/xposed-installer.jpg)
 * 推荐安装RE管理器，因为每次修改完重新安装项目后都要保证，```/data/data/de.robv.android.xposed.installer/conf/modules.list```中应用的位置与实际位置相匹配，否则就会导致xposed无法运行。
 * 一般的开发步骤也就是这样，但是在开始编写hook函数时，还需要提前反编译目标应用从而获得相应的类名和函数名。
 
