@@ -11,7 +11,7 @@ tags: Android Xposed
 
 ### 0x01 搭建开发环境
 
-* 新建Android项目，并导入(XposedBridgeApi.jar)[http://pan.baidu.com/s/1o8o1N7s]，然后修改项目中的AndroidMainfest.xml，添加如下几行。
+* 新建Android项目，并导入[XposedBridgeApi.jar](http://pan.baidu.com/s/1o8o1N7s)，然后修改项目中的AndroidMainfest.xml，添加如下几行。
 
 {% highlight xml linenos %}
 
@@ -25,9 +25,9 @@ tags: Android Xposed
             android:name="xposedminversion"
             android:value="30" />
 
-{% endhigghlight %}
+{% endhighlight %}
 
-* 手机必须获取Root权限，然后安装(XposedInstaller)[http://pan.baidu.com/s/1hrBywxI]，安装完之后如下图，在模块中勾选要开发的项目名。
+* 手机必须获取Root权限，然后安装[XposedInstaller](http://pan.baidu.com/s/1hrBywxI)，安装完之后如下图，在模块中勾选要开发的项目名。
 ！[](../image/xposed-installer.jpg)
 * 推荐安装RE管理器，因为每次修改完重新安装项目后都要保证，```/data/data/de.robv.android.xposed.installer/conf/modules.list```中应用的位置与实际位置相匹配，否则就会导致xposed无法运行。
 * 一般的开发步骤也就是这样，但是在开始编写hook函数时，还需要提前反编译目标应用从而获得相应的类名和函数名。
@@ -66,7 +66,7 @@ public class Test2 implements IXposedHookLoadPackage{
 	
 }
 
-{% endhigghlight %}
+{% endhighlight %}
 
 ### 0x04 遇到的几个问题
 
@@ -111,6 +111,6 @@ public class Test2 implements IXposedHookLoadPackage{
         });
 		 
 	 }
-{% endhigghlight %}
+{% endhighlight %}
 
-最后，关于Xposed详细的原理介绍请参考博客(http://blog.csdn.net/wxyyxc1992/article/details/17320911)[http://blog.csdn.net/wxyyxc1992/article/details/17320911]，看完这篇文章虽然没有看懂多少，但是深切体会到人外有人啊，自己还是太弱了！
+最后，关于Xposed详细的原理介绍请参考博客[http://blog.csdn.net/wxyyxc1992/article/details/17320911](http://blog.csdn.net/wxyyxc1992/article/details/17320911)，看完这篇文章虽然没有看懂多少，但是深切体会到人外有人啊，自己还是太弱了！
