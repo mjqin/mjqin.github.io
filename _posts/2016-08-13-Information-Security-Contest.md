@@ -70,8 +70,8 @@ tags: 信安大赛
 颁奖后
 ![](../image/IMG_1475.JPG)
 
-![](../image/IMG_1454.JPG)
+![](../image/IMG_1476.JPG)
 
-![](../image/IMG_1454.JPG)
+![](../image/IMG_1477.JPG)
 
 我们项目所有的材料都已经放在了我的github上：[https://github.com/mjqin/MalwareTerminator](https://github.com/mjqin/MalwareTerminator)
