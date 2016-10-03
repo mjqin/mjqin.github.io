@@ -1,9 +1,9 @@
 #markdown: rdiscount
 permalink: /:title/
 url: http://mjqin.github.io
-#highlighter: pygments
+highlighter: rouge
 gems: [jekyll-paginate]
-paginate: 20
+paginate: 30
 paginate_path: "page:num"
 name: mjqin
 description: Live your life.
@@ -13,6 +13,6 @@ duoshuo: mjqin
 weibo: 
 hub: mjqin
 safe: true
-pygments: true
+pygments: 
 auto: true
 about: "Just for fun."

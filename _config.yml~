@@ -1,0 +1,18 @@
+#markdown: rdiscount
+permalink: /:title/
+url: http://mjqin.github.io
+highlighter: rouge
+gems: [jekyll-paginate]
+paginate: 30
+paginate_path: "page:num"
+name: mjqin
+description: Live your life.
+author: mjqin
+email: qmj111@gmail.com
+duoshuo: mjqin 
+weibo: 
+hub: mjqin
+safe: true
+pygments: 
+auto: true
+about: "Just for fun."
