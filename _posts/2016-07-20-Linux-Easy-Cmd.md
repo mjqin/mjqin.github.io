@@ -17,12 +17,9 @@ tags: Linux
 
 ---
 ### Ubuntu安装Mongodb
+
 * 导入软件包管理系统公钥，```sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927```
-
 * 添加源列表并更新，```echo "deb http://repo.mongodb.org/apt/ubuntu trusty/mongodb-org/3.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.2.list，sudo apt-get update```
-
 * 安装mongodb，```sudo apt-get install -y mongodb-org```
-
 * 使用python连接mongodb需要先安装pymongo库，```wget http://pypi.python.org/packages/source/p/pymongo/pymongo-1.11.tar.gz```
-
 * 解压缩并安装，```tar zxvf pymongo-1.11.tar.gz， cd pymongo-1.11/，  sudo python setup.py install``` 
