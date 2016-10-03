@@ -16,6 +16,7 @@ tags: Linux
 * Linux制作U盘启动盘，分为两步。首先解除挂载的usb```umount /dev/sdb1```，后面sdb1可能是sdb2等，需要使用```df```命令查看具体的挂载路径。然后开始写入数据，```sudo dd if=镜像地址 of=/dev/sdb```，等命令结束，就制作完成了。
 
 ---
+
 ### Ubuntu安装Mongodb
 
 * 导入软件包管理系统公钥，```sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv EA312927```
