@@ -20,7 +20,7 @@ tags: Android UiAutomator
 
 这个有一个测试样例，功能是打开主界面上的微信，注意因为uiautomator本身就是一个模拟器，所以写出来的代码都是基本都是针对特定型号的手机的，当然也有可能支持不同类型的手机，具体还是得看人工在手机上操作的步骤是否相同，手机上的应用位置是否相同等等。
 
-{% highlight java linenos %}
+```java
 
 //所有UI自动测试都要继承UiAutomatorTestCase
 public class MessageTestCase extends UiAutomatorTestCase {
@@ -37,7 +37,7 @@ public class MessageTestCase extends UiAutomatorTestCase {
 	}
 }
 
-{% endhighlight %}
+```
 
 * 项目编写完成之后,就开始编译运行。首先打开cmd，进入```android sdk/tools/```目录下，运行```android.bat create uitest-project -n MessageTestCase -t 1 -p "d:\workspace\MessageTestCase"```，两个MessageTestCase都是项目名，而不是类名。运行完后会在项目路径下生产build.xml文件。
 * 然后编译需要安装一下apache-ant,下载地址[apache-ant](http://mirrors.cnnic.cn/apache//ant/binaries/apache-ant-1.9.7-bin.zip)。安装完后进入build.xml文件目录下，运行```apache-ant安装目录\bin\ant build```,运行完后会在工程目录的bin目录下生产MessageTestCase.jar文件。到这里电脑上的编译过程就结束了，下面开始接入手机，并在手机上运行我们的程序。
