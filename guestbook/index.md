@@ -1,6 +1,6 @@
 ---
 layout: LatestComments
-title: 留言
+title: 酒逢知己千杯少
 comments: no
 thread: 616
 ---
