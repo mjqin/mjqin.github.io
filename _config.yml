@@ -1,7 +1,7 @@
-#markdown: rdiscount
-permalink: /:title/
+markdown: kramdown
+permalink: /:year/:month/:day/:title
 url: http://mjqin.github.io
-highlighter: rouge
+highlighter: pygments
 gems: [jekyll-paginate]
 paginate: 30
 paginate_path: "page:num"
@@ -13,6 +13,5 @@ duoshuo: mjqin
 weibo: 
 hub: mjqin
 safe: true
-pygments: 
 auto: true
 about: "Just for fun."
