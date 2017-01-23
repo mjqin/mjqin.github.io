@@ -1,6 +1,6 @@
 markdown: kramdown
 markdown_ext:  markdown,mkdown,mkdn,mkd,md
-permalink: /:year/:month/:day/:title
+permalink: /:title
 url: http://mjqin.github.io
 highlighter: pygments
 gems: [jekyll-paginate]
