@@ -35,4 +35,18 @@ layout: default
     <a {% if page.next %} href="{{ page.next.url }}" class="pageNav"{% endif %} {% unless page.next %} class="pageNavInvalid" {% endunless %} >下一篇</a>
   </span>
 </section>
+<script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']],displayMath: [ ['$$', '$$']]},
+	  styles: {
+	".MathJax .mo, .MathJax .mi": {
+	    color: "inherit"
+	}
+    },
+	  "HTML-CSS": {scale: 200} 
+    });
+    </script>
+		<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+    
+  </script>
 {% include comments.md %}
