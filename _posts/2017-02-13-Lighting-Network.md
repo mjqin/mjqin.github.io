@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 闪电网络
+title: 《The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments》
 categories: 读书笔记
 tags: 闪电网络
 ---
