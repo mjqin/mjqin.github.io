@@ -2,7 +2,7 @@ markdown: kramdown
 markdown_ext:  markdown,mkdown,mkdn,mkd,md
 permalink: /:title
 url: http://mjqin.github.io
-highlighter: pygments
+highlighter: rouge
 gems: [jekyll-paginate]
 paginate: 30
 paginate_path: "page:num"
