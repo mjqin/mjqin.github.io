@@ -68,8 +68,8 @@ $$C_{k,v}(y_1,y_2,...,y_n) = E_k(y_1 \oplus E_k(y2 \oplus E_k(...E_k(y_n \oplus 
 
 #### 0x0202 签名验证
 
-1. 首先计算$h = H_2(L)$，对于所有的$i=1,...,n,$计算$z'_i = g^{s_i}y^{c_i}, z''_i = h^{s_i}\widetilde{y}^{c_i}$，然后计算$c_{i+1} = H_1(L,\widetilde{y},m,z'_i,z''_i),(i \ne n)$；
-2. 验证$c_1 \stackrel{?}{=} H_1(L,\widetilde{y},m,z'_n,z''_n)$，如果是则接受，否则拒绝签名。
+1. 首先计算$h = H_2(L)$，对于所有的$i=1,...,n,$计算$$z'_i = g^{s_i}y^{c_i}, z''_i = h^{s_i}\widetilde{y}^{c_i}$$，然后计算$$c_{i+1} = H_1(L,\widetilde{y},m,z'_i,z''_i),(i \ne n)$$；
+2. 验证$$c_1 \stackrel{?}{=} H_1(L,\widetilde{y},m,z'_n,z''_n)$$，如果是则接受，否则拒绝签名。
 3. 对于两个不同的签名，通过比较$\widetilde{y}$是否相同来判断是否是由同一个人产生的签名。
 
 #### 0x0203 小结
@@ -85,7 +85,7 @@ $$C_{k,v}(y_1,y_2,...,y_n) = E_k(y_1 \oplus E_k(y2 \oplus E_k(...E_k(y_n \oplus 
 给定一个消息$m$，一个公钥集合$L = \lbrace y_1,y_2,...,y_n \rbrace$，私钥$x_s$和对应的公钥$y_s,1 \le s \le n$，签名者按照如下方式产生最终的签名：
 
 1. 计算$h = H_2(L)，y_0 = h^{x_s}$；
-2. 通过下面的方程解出$c_s$，$$c_1 + ... + c_s + ... +c_n = H_1(L,y_0,m,z'_1,...,z'_n,z''_1,...,z''_n)$$其中对于所有的$i=1,...,n(i \ne s),s_i,c_i \in \mathbb{Z_q},z'_i=g^{s_i}{y_i}^{c_i}, z''_i=h^{s_i}{y_0}^{c_i},并且r \in \mathbb{Z_q}, z'_s = g^r, z''_s = h^r$；
+2. 通过下面的方程解出$c_s$，$$c_1 + ... + c_s + ... +c_n = H_1(L,y_0,m,z'_1,...,z'_n,z''_1,...,z''_n)$$其中对于所有的$$i=1,...,n(i \ne s),s_i,c_i \in \mathbb{Z_q},z'_i=g^{s_i}{y_i}^{c_i}, z''_i=h^{s_i}{y_0}^{c_i},并且r \in \mathbb{Z_q}, z'_s = g^r, z''_s = h^r$$；
 3. 计算$s_s = r - c_sx_s$。
 
 最后的签名为$\sigma = (y_0,c_1,...,c_n,s_1,...,s_n)$。
@@ -118,7 +118,22 @@ $$C_{k,v}(y_1,y_2,...,y_n) = E_k(y_1 \oplus E_k(y2 \oplus E_k(...E_k(y_n \oplus 
 
 1. 随机选择$\alpha,s_i \in \mathbb{Z_q}, i \in \lbrace 1,...,n \rbrace,i \ne j,$；
 2. 计算$$L_j = \alpha G$$ $$R_j = \alpha H_p(P_j)$$ $$c_{j+1} = h(m,L_j,R_j)$$
-3. 循环计算$$L_{j+1} = s_{j+1}G + c_{j+1}P_{j+1}$$ $$R_{j+1} = s_{j+1}H_p(P_{j+1}) + c_{j+1}I$$ $$c_{j+2} = h(m,L_{j+1},R_{j+1})$$ $$...$$  $$L_{j-1} = s_{j-1}G + c_{j-1}P_{j-1}$$ $$R_{j-1} = s_{j-1}H_p(P_{j-1}) + c_{j-1}I$$ $$c_{j} = h(m,L_{j-1},R_{j-1})$$
+3. 循环计算
+
+$$L_{j+1} = s_{j+1}G + c_{j+1}P_{j+1}$$
+
+$$R_{j+1} = s_{j+1}H_p(P_{j+1}) + c_{j+1}I$$ 
+
+$$c_{j+2} = h(m,L_{j+1},R_{j+1})$$
+
+$$...$$  
+
+$$L_{j-1} = s_{j-1}G + c_{j-1}P_{j-1}$$ 
+
+$$R_{j-1} = s_{j-1}H_p(P_{j-1}) + c_{j-1}I$$ 
+
+$$c_{j} = h(m,L_{j-1},R_{j-1})$$
+
 4. 上面一步就算出了所有的$c_i$，最后计算$s_j = \alpha - c_jx_j$；
 
 最后的签名就是$\sigma = (I,c_1,s_1,...,s_n)$。
