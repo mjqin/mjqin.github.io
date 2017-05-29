@@ -54,7 +54,7 @@ tags: 环签名 身份基签名
 
 和之前介绍的ID-based身份加密一样，签名也是分为以下几个部分：
 
-* **Setup**： 定义一个安全参数$l$，随机选$s \in _RZ_P^*, u \in _RZ_P^*$，生成一个accumulator，包括函数$(f,g),t \gets (p,G_1,G_2,G_T,e(.,.),\psi)$和$t' \gets (P,Q,sQ,...,s^qQ)$，其中$q$是环中用户的个数上界，令$Q_{pub}=sQ,P_{pub}=\psi(Q_{pub})$，$H_0,H_1$分别是哈希函数，最后公开的参数有$params \gets (l,t,t',u,H_0,H_1,f\circ g)$，主私钥$mk \gets s$。
+* **Setup**：定义一个安全参数$l$，随机选$$s \in _RZ_P^*, u \in _RZ_P^*$$,生成一个accumulator，包括函数$$(f,g),t \gets (p,G_1,G_2,G_T,e(.,.),\psi)$$和$$t' \gets (P,Q,sQ,...,s^qQ)$$,其中$$q$$是环中用户的个数上界，令$$Q_{pub}=sQ,P_{pub}=\psi(Q_{pub})$$，$H_0,H_1$分别是哈希函数，最后公开的参数有$$params \gets (l,t,t',u,H_0,H_1,f\circ g)$$，主私钥$mk \gets s$。
 * **KeyGen**：通过用户的id计算出对应的私钥$s_{id_i} \gets \frac{1}{H_0(id_i) + s}P$, 公钥就直接使用id，用户可以通过验证$e(H_0(id_i)Q + Q_{pub}, s_{id_i}) = e(Q,P)$是否成立来验证生成的私钥是否正确。
 * **MakeGPK**：给定一个身份集合$R = \{id_i\}^k_{i=1}$，计算集合$X = \{H_0(id_i)\}^k_{i=1}$，并且生成群公钥$gpk = V \gets g(f(u,X))$。
 * **MakeGSK**：每一个用户$id_s \in R, R=\{id_i\}^k_{i=1}$生成自己的群私钥$gsk = (h_{id_s}, s_{id_s},W)$，其中$h_{id_s} \gets H_0(id_s), W \gets g(f(u,X')), X' = \{H_0(id_i)\}^k_{i=1,i \ne s}$。
