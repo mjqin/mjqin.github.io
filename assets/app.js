@@ -1,5 +1,6 @@
 const root = document.documentElement;
 const themeButton = document.querySelector('.theme-toggle');
+const giscusScript = document.querySelector('script[src="https://giscus.app/client.js"]');
 const savedTheme = localStorage.getItem('blog-theme');
 
 if (savedTheme === 'light' || savedTheme === 'dark') {
@@ -12,11 +13,35 @@ function updateThemeButton() {
   themeButton.querySelector('span').textContent = isLight ? '☾' : '☼';
 }
 
+function updateCommentsTheme() {
+  if (!giscusScript) return;
+  const theme = root.dataset.theme === 'light' ? 'light' : 'dark';
+  giscusScript.dataset.theme = theme;
+  const frame = document.querySelector('iframe.giscus-frame');
+  if (frame && frame.contentWindow) {
+    frame.contentWindow.postMessage({ giscus: { setConfig: { theme } } }, 'https://giscus.app');
+  }
+}
+
 updateThemeButton();
+updateCommentsTheme();
+if (giscusScript) {
+  giscusScript.addEventListener('error', () => {
+    document.querySelector('.comments-error').hidden = false;
+  });
+  giscusScript.addEventListener('load', () => {
+    const frame = document.querySelector('iframe.giscus-frame');
+    if (frame) {
+      frame.addEventListener('load', updateCommentsTheme);
+      updateCommentsTheme();
+    }
+  });
+}
 themeButton.addEventListener('click', () => {
   root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
   localStorage.setItem('blog-theme', root.dataset.theme);
   updateThemeButton();
+  updateCommentsTheme();
 });
 
 const grid = document.querySelector('.article-grid');

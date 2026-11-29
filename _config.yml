@@ -11,7 +11,11 @@ name: mjqin
 description: Live your life.
 author: mjqin
 email: qmj111@gmail.com
-duoshuo: mjqin 
+giscus:
+  repo: mjqin/mjqin.github.io
+  repo_id: MDEwOlJlcG9zaXRvcnk0ODE2MjUzNQ==
+  category: Announcements
+  category_id: DIC_kwDOAt7m584DMPr8
 weibo: 
 hub: mjqin
 safe: true
