@@ -1,6 +1,6 @@
 # mjqin 的博客
 
-博客使用 Jekyll 和 CODE / NOTES 模板，发布于 [GitHub Pages](https://mjqin.github.io/)。原博客模板修改自[飘过的小牛](http://github.thinkingbar.com)的博客。
+博客使用 Jekyll 和 CODE / NOTES 模板，发布于 [GitHub Pages](https://mjqin.github.io/)。页面模板通过 GitHub Copilot 生成。
 
 ## 本地预览
 
