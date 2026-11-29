@@ -3,7 +3,8 @@ markdown_ext:  markdown,mkdown,mkdn,mkd,md
 permalink: /:title
 url: http://mjqin.github.io
 highlighter: rouge
-gems: [jekyll-paginate]
+plugins: [jekyll-paginate]
+whitelist: [jekyll-paginate]
 paginate: 30
 paginate_path: "page:num"
 name: mjqin

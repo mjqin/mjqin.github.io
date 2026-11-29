@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 有理想
-categories: 锤子哥说你们都不行
+categories: 生活
 tags: 有理想 职业现状
 ---
 

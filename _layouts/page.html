@@ -2,10 +2,14 @@
 layout: default
 ---
 
-<section class="post">
-  {{ content }}
-</section>
-{% if page.comments %}
-{% include comments.md %}
-{% endif %}
-
+<article class="article-page">
+  <a class="back-link" href="{{ '/' | relative_url }}#articles">← 返回文章列表</a>
+  <div class="section-kicker"><span>{{ site.name | escape }}</span> / NOTES</div>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="prose">
+    {{ content }}
+  </div>
+  {% if page.comments %}
+    {% include comments.md %}
+  {% endif %}
+</article>

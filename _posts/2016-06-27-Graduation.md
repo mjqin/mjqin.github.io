@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 毕业感言
-categories: 嘿你的鱼塘
+categories: 生活
 tags: 毕业 生活
 ---
 

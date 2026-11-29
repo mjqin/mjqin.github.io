@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 《一九八四》 乔治.奥威尔
-categories: 读书计划
+categories: 笔记
 tags: 闲扯谈
 ---
 

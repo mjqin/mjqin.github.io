@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 所思所想
-categories: 嘿你的鱼塘
+categories: 生活
 tags: 直面人生的思考
 ---
 

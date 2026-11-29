@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 毕业实习小结
-categories: 嘿你的鱼塘
+categories: 生活
 tags: 实习 总结
 ---
 

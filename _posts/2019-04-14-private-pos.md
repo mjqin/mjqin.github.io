@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Proof-of-Stake Protocols for Privacy-Aware Blockchains
-categories: 论文笔记
+categories: 笔记
 tags: 区块链 共识算法
 ---
 

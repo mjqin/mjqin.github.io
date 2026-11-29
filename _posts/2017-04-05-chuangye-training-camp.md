@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 《复旦创新创业训练营总结》
-categories: 总结
+categories: 生活
 tags: 创业
 ---
 
