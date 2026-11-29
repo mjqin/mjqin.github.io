@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 关于阅读计划
-categories: 读书计划
+categories: 笔记
 tags: 闲扯淡
 ---
 

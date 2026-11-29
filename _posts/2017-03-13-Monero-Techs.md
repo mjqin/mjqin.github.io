@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 《门罗币基础技术介绍》
-categories: 论文笔记
+categories: 笔记
 tags: 区块链 门罗币 加密货币
 ---
 

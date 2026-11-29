@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Ubuntu ftp 服务器搭建
-categories: Ubuntu
+categories: 技术
 tags: ftp server
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Linux常用命令收集
-categories: Linux
+categories: 笔记
 tags: Linux
 ---
 

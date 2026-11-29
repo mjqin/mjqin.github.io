@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A Survey on Ring Signature
-categories: 论文笔记
+categories: 笔记
 tags: 门罗币 环签名
 ---
 

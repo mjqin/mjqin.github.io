@@ -1,7 +1,7 @@
 ---
 title: 个人博客搭建入坑指南
 layout: post
-categories: tech
+categories: 技术
 tags: 博客
 ---
 

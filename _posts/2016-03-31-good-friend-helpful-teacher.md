@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 良师益友
-categories: 嘿你的鱼塘
+categories: 生活
 tags: 导师 生活
 ---
 

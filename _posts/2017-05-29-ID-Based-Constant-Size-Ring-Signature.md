@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 基于身份的常数级环签名
-categories: 论文笔记
+categories: 笔记
 tags: 环签名 身份基签名
 ---
 

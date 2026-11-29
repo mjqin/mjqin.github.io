@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Android平台下微信数据库解密
-categories: Android
+categories: 技术
 tags: Android 微信数据库
 ---
 

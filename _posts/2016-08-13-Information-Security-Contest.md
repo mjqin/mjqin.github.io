@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Malware Fighter
-categories: 锤子哥说你们都不行
+categories: 技术
 tags: 信安大赛
 ---
 

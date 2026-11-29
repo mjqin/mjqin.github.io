@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Android Xposed 学习笔记
-categories: Android
+categories: 笔记
 tags: Android Xposed
 ---
 

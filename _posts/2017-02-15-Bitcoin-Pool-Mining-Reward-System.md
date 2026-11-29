@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 《Analysis of Bitcoin Pooled Mining Reward Systems》
-categories: 论文笔记
+categories: 笔记
 tags: 矿池协议 矿池攻击
 ---
 

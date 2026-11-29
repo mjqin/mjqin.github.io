@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 区块链：定义未来金融与经济新格局
-categories: 区块链
+categories: 技术
 tags: 区块链
 ---
 

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: python学习笔记(3)
-categories: python学习
+categories: 笔记
 tags: python
 ---
 

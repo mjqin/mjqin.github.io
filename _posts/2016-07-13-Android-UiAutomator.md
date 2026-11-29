@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Android UiAutomator 入门教程(1)
-categories: Android
+categories: 技术
 tags: Android UiAutomator
 ---
 

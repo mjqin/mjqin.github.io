@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 月亮与六便士
-categories: 读书笔记
+categories: 笔记
 tags: 毛姆 闲扯淡
 ---
 
