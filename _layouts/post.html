@@ -34,7 +34,9 @@ layout: default
       <span aria-disabled="true">下一篇 →</span>
     {% endif %}
   </nav>
-  {% include comments.md %}
+  {% unless page.comments == false %}
+    {% include comments.md %}
+  {% endunless %}
 </article>
 
 <script type="text/x-mathjax-config">

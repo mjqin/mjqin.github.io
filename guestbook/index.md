@@ -1,8 +1,7 @@
 ---
-layout: LatestComments
+layout: page
 title: 酒逢知己千杯少
-comments: no
-thread: 616
+comments: true
 ---
 
 ![come on](guest.jpg)
